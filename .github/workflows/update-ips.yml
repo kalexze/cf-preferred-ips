@@ -1,0 +1,19 @@
+name:
+
+on:
+
+更新优选 IP 列表
+
+schedule:
+
+cron: '*/15 * * * *'
+
+workflow_dispatch:
+
+permissions:
+
+contents: write
+
+jobs:
+
+update:
