@@ -1,0 +1,5 @@
+cfsaas.080112.xyz:443#cfsaas.080112.xyz
+academy.7shifts.com:443#academy.7shifts.com
+wppaunz.com:443#wppaunz.com
+china-mobile.cname.cloudflare.468123.xyz:443#china-mobile.cname.cloudflare.468123.xyz
+tajikistan.mfa.gov.ua:443#tajikistan.mfa.gov.ua
