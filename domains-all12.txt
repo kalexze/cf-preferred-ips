@@ -1,0 +1,12 @@
+store.ubi.com:443#育碧商城
+serviceshub.samsclub.com:443#山姆会员
+www.allianz.com:443#安联集团
+www.decathlon.com:443#迪卡侬
+www.asda.com:443#阿斯达
+www.shopify.com:443#Shopify
+cookiebot.com:443#Cookiebot
+bluehost.com:443#BlueHost
+nexusmods.com:443#NexusMods
+glassdoor.com:443#Glassdoor
+www.jimdo.com:443#Jimdo
+openai.com:443#OpenAI
