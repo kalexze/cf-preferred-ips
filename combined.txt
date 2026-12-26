@@ -49,12 +49,12 @@
 159.195.251.249:443#VIE
 188.255.157.153:443#US 🇺🇸
 jobsdb.com:443#优选域名 jobsdb.com
-www.shopify.com:443#优选域名 www.shopify.com
-gh-proxy.com:443#优选域名 gh-proxy.com
-cfgo.timelate.com:443#优选域名 cfgo.timelate.com
-cf.777791.xyz:443#优选域名 cf.777791.xyz
-cd.cloudflare.19931110.xyz:443#优选域名 cd.cloudflare.19931110.xyz
-wppaunz.com:443#优选域名 wppaunz.com
 www.ntu.edu.sg:443#优选域名 www.ntu.edu.sg
-mfa.gov.ua:443#优选域名 mfa.gov.ua
+www.shopify.com:443#优选域名 www.shopify.com
 linear.app:443#优选域名 linear.app
+gh-proxy.com:443#优选域名 gh-proxy.com
+cfvip.cf.3666888.xyz:443#优选域名 cfvip.cf.3666888.xyz
+yg6.ygkkk.dpdns.org:443#优选域名 yg6.ygkkk.dpdns.org
+www.mlkj888.com:443#优选域名 www.mlkj888.com
+cfgo.timelate.com:443#优选域名 cfgo.timelate.com
+www.vastnovel.com:443#优选域名 www.vastnovel.com
