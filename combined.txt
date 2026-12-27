@@ -48,13 +48,13 @@
 193.122.119.241:443#KR 🇰🇷
 139.84.164.189:443#DEL
 62.233.57.13:443#PRG
-cf.xreak.top:443#优选域名 cf.xreak.top
-ip.skk.moe:443#优选域名 ip.skk.moe
-w3.org:443#优选域名 w3.org
-cf.468123.xyz:443#优选域名 cf.468123.xyz
-nova21.cf.090227.xyz:443#优选域名 nova21.cf.090227.xyz
-cf-cname.xingpingcn.top:443#优选域名 cf-cname.xingpingcn.top
-fn.130519.xyz:443#优选域名 fn.130519.xyz
-cmcc.vvvv.ee:443#优选域名 cmcc.vvvv.ee
-tajikistan.mfa.gov.ua:443#优选域名 tajikistan.mfa.gov.ua
 www.bis.gov:443#优选域名 www.bis.gov
+cnllm.com:443#优选域名 cnllm.com
+cf.130519.xyz:443#优选域名 cf.130519.xyz
+m.iyf.tv:443#优选域名 m.iyf.tv
+www.akasantech.com:443#优选域名 www.akasantech.com
+cf.xreak.top:443#优选域名 cf.xreak.top
+cdn1.jwcmdr.top:443#优选域名 cdn1.jwcmdr.top
+ip.skk.moe:443#优选域名 ip.skk.moe
+openai.com:443#优选域名 openai.com
+kickstarter.com:443#优选域名 kickstarter.com
