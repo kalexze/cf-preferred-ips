@@ -48,13 +48,13 @@
 188.255.156.143:443#US 🇺🇸
 125.7.24.251:443#SYD
 193.122.119.241:443#KR 🇰🇷
-cf.130519.xyz:443#优选域名 cf.130519.xyz
 linear.app:443#优选域名 linear.app
 funko.com:443#优选域名 funko.com
 kickstarter.com:443#优选域名 kickstarter.com
-staticdelivery.nexusmods.com:443#优选域名 staticdelivery.nexusmods.com
-www.bis.gov:443#优选域名 www.bis.gov
-m.iyf.tv:443#优选域名 m.iyf.tv
+cf.130519.xyz:443#优选域名 cf.130519.xyz
+coreweave.com:443#优选域名 coreweave.com
 cdn.cf.3666888.xyz:443#优选域名 cdn.cf.3666888.xyz
-hk.cf.3666888.xyz:443#优选域名 hk.cf.3666888.xyz
+yg11.ygkkk.dpdns.org:443#优选域名 yg11.ygkkk.dpdns.org
 wppaunz.com:443#优选域名 wppaunz.com
+www.hdmoli.com:443#优选域名 www.hdmoli.com
+yx.cf.090227.xyz:443#优选域名 yx.cf.090227.xyz
