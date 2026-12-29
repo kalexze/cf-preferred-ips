@@ -56,5 +56,5 @@ bestcf.onecf.eu.org:443#日本-住宅-08-线1
 icook.tw:443#日本-住宅-08-线2
 www.visa.com.sg:443#日本-住宅-09-线1
 www.csgo.com:443#日本-住宅-09-线2
-ip.sb:443#美国-住宅-01-线1
-www.cloudflare-cn.com:443#美国-住宅-01-线2
+ip.sb:443#日本-住宅-10-线1
+www.cloudflare-cn.com:443#日本-住宅-10-线2
