@@ -44,3 +44,6 @@ www.cloudflare-cn.com:443#日本-住宅-10-线2
 104.19.42.99:443#HK 🇭🇰
 104.16.245.66:443#HK 🇭🇰
 104.18.42.122:443#HK 🇭🇰
+bestcf.top:443#优选域名 bestcf.top
+cdn.2020111.xyz:443#优选域名 cdn.2020111.xyz
+cfip.cfcdn.vip:443#优选域名 cfip.cfcdn.vip
